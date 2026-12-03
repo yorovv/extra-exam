@@ -96,3 +96,33 @@ width: 200px;
     justify-content: center;
     gap: 30px;
 }
+.div5{
+    max-width: 1300px;
+    margin: auto;
+     background-image: linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),
+    url("./startup\ 3.png");
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    row-gap: 30px;
+}
+.span1{
+    padding: 30px;
+}
+.h{
+    
+background-color: #07AF91;
+border-radius: 1px;
+width: 800px;
+height: 100px;
+display: flex;
+align-items: center;
+padding-left: 30px;
+
+}
+.border11{
+    width: 200px;
+    height: 60px;
+}
