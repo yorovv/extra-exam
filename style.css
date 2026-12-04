@@ -465,6 +465,7 @@ gap: 50px;
     max-width: 1300px;
     height: 500px;
    margin-top: 100px;
+   margin: auto;
 }
 .div144{
      display: flex;
@@ -481,6 +482,11 @@ gap: 50px;
     width: 1000px;
     margin-left: 150px;
     margin-top: 50px;
+   
+}
+.img1{
+    max-width: 1300px;
+    margin: auto;
 }
 .ss{
     color: white;
@@ -508,4 +514,38 @@ gap: 50px;
     max-width: 1300px;
     margin: auto;
     margin-top: 150px;
+}
+.div16{
+    max-width: 1300px;
+    margin: auto;
+    margin-top: 200px;
+}
+.box1{
+    width: 250px;
+    height: 100px;
+    background-color: white;
+    box-shadow: 0px 5px 20px rgb(0,0,0,0.10);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.box11{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 30px;
+    justify-content: center;
+}
+.div17{
+    max-width: 1300px;
+    margin: auto;
+     background-image: linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),
+    url("./Rectangle\ 1992.png");
+    height: 400px;
+    margin-top: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    row-gap: 30px;
 }
