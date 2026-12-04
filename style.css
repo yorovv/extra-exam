@@ -13,6 +13,11 @@ header{
     
     
 }
+.body{
+    max-width: 1300px;
+    margin: auto;
+    background-color: RGB 255 255 255;
+}
 .div1{
     display: flex;
     justify-content: space-evenly;
@@ -368,4 +373,91 @@ row-gap: 10px;
     align-items: center;
     gap: 20px;
     margin-top: 150px;
+}
+.div12{
+    max-width: 1300px;
+    margin: auto;
+    margin-top: 150px;
+}
+.sena{
+    border-radius: 4px;
+    width: 300px;
+    height: 200px;
+    background-color: white;
+    box-shadow: 0px 5px 20px rgb(0,0,0,0.10);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    row-gap: 20px;
+}
+.sena1{
+    border-top: 1px solid rgb(231, 231, 231);
+    border-radius: 4px;
+    width: 300px;
+    height: 250px;
+    background-color: white;
+    box-shadow: 0px 5px 20px rgb(0,0,0,0.10);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    row-gap: 20px;
+}
+.sena2{
+    border-top: 1px solid rgb(231, 231, 231);
+    border-radius: 4px;
+    width: 300px;
+    height: 50px;
+    background-color: white;
+    box-shadow: 0px 5px 20px rgb(0,0,0,0.10);
+    display: flex;
+    
+    justify-content: space-evenly;
+    align-items: center;
+   gap: 60px;
+}
+.sena3{
+    border-top: 1px solid rgb(231, 231, 231);
+    border-radius: 4px;
+    width: 300px;
+    height: 50px;
+    background-color: white;
+    box-shadow: 0px 5px 20px rgb(0,0,0,0.10);
+    display: flex;
+    
+    justify-content: space-evenly;
+    align-items: center;
+   gap: 100px;
+}
+.sena4{
+    border-radius: 4px;
+    width: 300px;
+    height: 150px;
+    background-color: white;
+    box-shadow: 0px 5px 20px rgb(0,0,0,0.10);
+   border-top:1px solid rgb(231, 228, 228) ;
+
+    
+    
+}
+.senas{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+.div13{
+    max-width: 1300px;
+    margin: auto;
+    margin-top: 100px;
+   
+}
+.div133{
+    max-width: 1300px;
+    margin: auto;
+    display: flex;
+justify-content: center;
+align-items: center;
+gap: 50px;
 }
