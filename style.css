@@ -477,3 +477,35 @@ gap: 50px;
     width: 1000px;
     margin-left: 150px;
 }
+.img{
+    width: 1000px;
+    margin-left: 150px;
+    margin-top: 50px;
+}
+.ss{
+    color: white;
+    border-radius: 100px;
+    width: 30px;
+    height: 30px;
+    background-color: #016CA8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.lizo{
+    display: flex;
+    flex-direction: column;
+   
+    align-items: center;
+}
+.krug{
+    display: flex;
+    justify-content: center;
+ align-items: center; 
+   
+}
+.div15{
+    max-width: 1300px;
+    margin: auto;
+    margin-top: 150px;
+}
