@@ -112,6 +112,7 @@ width: 200px;
     align-items: center;
     flex-direction: column;
     row-gap: 30px;
+    margin-top: 50px;
 }
 .span1{
     padding: 30px;
@@ -582,6 +583,7 @@ gap: 50px;
     display: flex;
     justify-content: center;
     align-items: center;
+    margin-top: 100px;
 }
 .telegram{
     display: flex;
@@ -635,4 +637,14 @@ gap: 50px;
    .borderrr{
     width: 150px;
    }
-   
+   footer{
+    max-width: 1300px;
+    margin: auto;
+     background-image: linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),
+    url("./uae-4-2048x1367\ 2.png");
+    height: 200px;
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+   }
